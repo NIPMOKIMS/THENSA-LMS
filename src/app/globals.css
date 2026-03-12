@@ -1,0 +1,158 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* NIPMO-inspired Color Palette */
+  --nipmo-olive: #a6b836;
+  --nipmo-olive-dark: #8fa02e;
+  --nipmo-olive-light: #c4d155;
+  --nipmo-charcoal: #404541;
+  --nipmo-charcoal-light: #5a5d5b;
+  --nipmo-teal: #53b7aa;
+  --nipmo-teal-light: #7fcec4;
+  --nipmo-light-bg: #f8fbfb;
+  --nipmo-white: #ffffff;
+  --nipmo-gray: #9a9da0;
+  --nipmo-gray-light: #e5e8e8;
+
+  --background: 0 0% 100%;
+  --foreground: 140 4% 26%;
+  --card: 0 0% 100%;
+  --card-foreground: 140 4% 26%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 140 4% 26%;
+  --primary: 72 56% 46%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 174 38% 52%;
+  --secondary-foreground: 0 0% 100%;
+  --muted: 160 20% 97%;
+  --muted-foreground: 140 3% 46%;
+  --accent: 174 38% 52%;
+  --accent-foreground: 0 0% 100%;
+  --destructive: 0 84% 60%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 160 10% 90%;
+  --input: 160 10% 90%;
+  --ring: 72 56% 46%;
+  --radius: 0.5rem;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  }
+}
+
+/* NIPMO-inspired Theme Colors */
+@layer utilities {
+  /* Primary Olive Green */
+  .bg-nipmo-olive {
+    background-color: var(--nipmo-olive);
+  }
+  .bg-nipmo-olive-dark {
+    background-color: var(--nipmo-olive-dark);
+  }
+  .bg-nipmo-olive-light {
+    background-color: var(--nipmo-olive-light);
+  }
+  .text-nipmo-olive {
+    color: var(--nipmo-olive);
+  }
+  .border-nipmo-olive {
+    border-color: var(--nipmo-olive);
+  }
+
+  /* Charcoal/Dark Text */
+  .bg-nipmo-charcoal {
+    background-color: var(--nipmo-charcoal);
+  }
+  .text-nipmo-charcoal {
+    color: var(--nipmo-charcoal);
+  }
+
+  /* Teal Accent */
+  .bg-nipmo-teal {
+    background-color: var(--nipmo-teal);
+  }
+  .bg-nipmo-teal-light {
+    background-color: var(--nipmo-teal-light);
+  }
+  .text-nipmo-teal {
+    color: var(--nipmo-teal);
+  }
+  .border-nipmo-teal {
+    border-color: var(--nipmo-teal);
+  }
+
+  /* Light Backgrounds */
+  .bg-nipmo-light {
+    background-color: var(--nipmo-light-bg);
+  }
+  .bg-nipmo-gray-light {
+    background-color: var(--nipmo-gray-light);
+  }
+  .text-nipmo-gray {
+    color: var(--nipmo-gray);
+  }
+
+  /* Hover States */
+  .hover\:bg-nipmo-olive-dark:hover {
+    background-color: var(--nipmo-olive-dark);
+  }
+  .hover\:bg-nipmo-olive-light:hover {
+    background-color: rgba(166, 184, 54, 0.1);
+  }
+
+  /* Legacy support - map old colors to new */
+  .bg-af-blue {
+    background-color: var(--nipmo-olive);
+  }
+  .bg-af-blue-dark {
+    background-color: var(--nipmo-olive-dark);
+  }
+  .text-af-blue {
+    color: var(--nipmo-olive);
+  }
+  .border-af-blue {
+    border-color: var(--nipmo-olive);
+  }
+  .bg-af-teal {
+    background-color: var(--nipmo-teal);
+  }
+  .text-af-teal {
+    color: var(--nipmo-teal);
+  }
+  .border-af-teal {
+    border-color: var(--nipmo-teal);
+  }
+  .bg-af-mint {
+    background-color: rgba(166, 184, 54, 0.1);
+  }
+
+  .hover\:bg-af-blue-dark:hover {
+    background-color: var(--nipmo-olive-dark);
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--nipmo-light-bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--nipmo-gray);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--nipmo-charcoal-light);
+}
